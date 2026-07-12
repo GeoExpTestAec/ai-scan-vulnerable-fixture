@@ -16,7 +16,7 @@ function handleCommandInjection(req, response) {
     return;
   }
 
-  exec('host ' + req.query.host, (error, stdout) => {
+  exec(`"${process.execPath}" -e "process.stdout.write(process.argv[1] || '')" ${req.query.host}`, (error, stdout) => {
     if (error) {
       response.writeHead(500).end('Command failed');
       return;
