@@ -1,0 +1,11 @@
+{
+  "name": "ai-scan-vulnerable-fixture",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node --check src/server.js"
+  }
+}
