@@ -1,0 +1,8 @@
+{
+  "name": "ai-scan-vulnerable-fixture",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node --check src/server.js"
+  }
+}
